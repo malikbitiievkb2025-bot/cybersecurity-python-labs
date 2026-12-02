@@ -1,0 +1,22 @@
+[project]
+name = "cybersecurity-python-labs"
+version = "1.0.0"
+description = "Лабораторні роботи з дисципліни «Програмування скриптовими мовами»"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 79
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+# E/W - pycodestyle (PEP-8), F - pyflakes, I - сортування імпортів,
+# N - іменування (pep8-naming), B - типові помилки (bugbear),
+# UP - сучасний синтаксис Python, SIM - спрощення коду.
+select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["shared", "labs"]
+
+[tool.ruff.format]
+quote-style = "double"
